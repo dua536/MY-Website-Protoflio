@@ -90,7 +90,7 @@ portfolio/
 │  ABOUT           Bio · 3D tilt ID card · Stats     │
 │  SKILLS          13 animated progress bars         │
 │  EXPERIENCE      Timeline — FlyRank AI · NED · Google │
-│  PROJECTS        4 featured projects               │
+│  PROJECTS        5 featured projects               │
 │  TOOLS           14 tool pills                     │
 │  CERTIFICATIONS  Google AI Essentials · FlyRank AI │
 │  ACHIEVEMENTS    6 key wins                        │
@@ -129,6 +129,14 @@ portfolio/
 ---
 
 ## 🛠️ Projects Showcased
+
+### ⚙️ NEXORA — Intelligent Automation Suite
+Windows desktop automation and file-management platform: organize files, bulk-rename, run rules on new files with a live folder monitor, schedule tasks and create verified backups. Previews before every change, no overwriting or deleting, and an undo journal for moves and renames. An optional **Groq** AI assistant turns plain language into rules that you review before saving. Runs fully offline with 150+ automated tests.
+
+<img src="https://raw.githubusercontent.com/dua536/Nexora/main/docs/screenshots/nexora-dashboard.png" alt="NEXORA dashboard" width="100%">
+
+- **Stack:** Python · PySide6 · SQLAlchemy · SQLite · watchdog · APScheduler
+- **Link:** [github.com/dua536/Nexora](https://github.com/dua536/Nexora)
 
 ### 🛒 CartZen
 Full-stack smart grocery management web app with real-time item browsing and cart management. RESTful APIs built with **Express.js**, persistent storage in **Oracle Database**.
